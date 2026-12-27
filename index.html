@@ -69,7 +69,7 @@ footer{background:var(--deep);color:#d5ecec;padding:32px max(5vw,16px);font-size
 // 只有放上正式網站後才提供下載，預覽環境會擋下載
 const LIVE=/github\.io$/.test(location.hostname);
 const $=i=>document.getElementById(i);
-const groups=[['JourneyMap 地圖','小地圖和全螢幕地圖','4 MB',1],['環境音效與天氣粒子','更真實的環境聲、回音和雨雪','86 MB',1],['介面與外觀加強','3D 皮膚、生物血條、物品邊框','3 MB',1],['光影','Iris 加上 BSL、Bliss 光影包，需要較好的顯示卡','6 MB',0],['Distant Horizons 遠景','看見非常遠的地形，會多用一些記憶體','30 MB',0]];
+const groups=[['JourneyMap 地圖','小地圖和全螢幕地圖','4 MB',1],['環境音效與天氣粒子','更真實的環境聲、回音和雨雪','86 MB',1],['介面與外觀加強','3D 皮膚、生物血條、物品邊框','3 MB',1],['光影','Iris 加上 BSL、Bliss 光影包，需要較好的顯示卡','6 MB',0],['Distant Horizons 遠景','看見非常遠的地形，會多用一些記憶體','30 MB',0],['礦石發光','Emissive Glowing Ores，原版礦石在黑暗中也看得見','不到 1 MB',0]];
 $('rows').innerHTML=groups.map(([n,d,s,r])=>`<div class="row"><b>${n}</b><span>${d}</span><span>${s}</span><span class="tag ${r?'on':''}">${r?'建議安裝':'自由選擇'}</span></div>`).join('');
 if(!LIVE)document.querySelectorAll('.file').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();$('dlnote').textContent='這是預覽版，正式上線後就能下載。';if(a.id!=='dl')a.textContent='.mrpack 版本（上線後可下載）'}));
 document.querySelectorAll('[data-copy]').forEach(b=>b.addEventListener('click',async()=>{try{await navigator.clipboard.writeText($(b.dataset.copy).textContent);b.textContent='已複製'}catch{b.textContent='請手動選取'}}));
