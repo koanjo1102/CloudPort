@@ -7,7 +7,7 @@
 **伺服器地址**
 
 ```
-tongsahur.ddns.net:25566
+analyzing-vancouver.tun.ply.gg
 ```
 
 Minecraft 1.21.1・NeoForge 21.1.268・需要 Java 版正版帳號
