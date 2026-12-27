@@ -30,7 +30,7 @@ Minecraft 1.21.1・NeoForge 21.1.268・需要 Java 版正版帳號
 | 介面與外觀加強 | 3D 皮膚、生物血條、物品邊框 | 3 MB | 建議 |
 | 光影 | Iris、BSL、Bliss，需要較好的顯示卡 | 6 MB | 自選 |
 | Distant Horizons 遠景 | 看見非常遠的地形，較吃記憶體 | 30 MB | 自選 |
-| 礦石發光 | Emissive Glowing Ores，原版礦石在黑暗中也看得見 | 不到 1 MB | 自選 |
+| 礦石發光 | Emissive Glowing Ores，礦石在黑暗中也看得見 | 不到 1 MB | 自選 |
 
 ## 常見問題
 
